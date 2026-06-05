@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Builds and compiled output
+dist/
+target/
+*.exe
+
+# Environment variables — never commit to the repository
+.env
+.env.local
+.env.*.local
+
+# Python virtual environments
+env/
+venv/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# GenPy — internal working files
+.genpy_*
